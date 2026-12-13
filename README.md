@@ -1,1 +1,1 @@
-# jarvis-mobile-edition-
+# jarvis-mobile-edit
